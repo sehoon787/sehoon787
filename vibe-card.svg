@@ -27,15 +27,15 @@
     </g>
     <g transform="translate(320, 0)">
       <text class="stat-label">📅 Today</text>
-      <text y="22" class="stat-value-small">486.3M / $220.76</text>
+      <text y="22" class="stat-value-small">59.4M / $25.86</text>
     </g>
     <g transform="translate(510, 0)">
       <text class="stat-label">📊 This Week</text>
-      <text y="22" class="stat-value-small">4.9B / $2346.46</text>
+      <text y="22" class="stat-value-small">3.9B / $1913.11</text>
     </g>
     <g transform="translate(710, 0)">
       <text class="stat-label">📈 This Month</text>
-      <text y="22" class="stat-value-small">22.6B / $10824.95</text>
+      <text y="22" class="stat-value-small">22.3B / $10723.15</text>
     </g>
   </g>
   <!-- Weekly Usage Chart -->
@@ -103,5 +103,5 @@
       <text x="680" y="11" class="model-label">5-2 6% ($1878.72)</text>
     </g>
   </g>
-  <text x="25" y="390" class="footer">Updated: 2026-12-07 21:03 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
+  <text x="25" y="390" class="footer">Updated: 2026-12-08 01:38 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
 </svg>
