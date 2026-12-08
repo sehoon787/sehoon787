@@ -5085,51 +5085,60 @@
     },
     {
       "date": "2026-12-08",
-      "inputTokens": 3948,
-      "outputTokens": 1190408,
-      "cacheCreationTokens": 7540001,
-      "cacheReadTokens": 221056566,
-      "totalTokens": 229790923,
-      "totalCost": 97.56814644999986,
+      "inputTokens": 6914,
+      "outputTokens": 2491308,
+      "cacheCreationTokens": 15711700,
+      "cacheReadTokens": 421332240,
+      "totalTokens": 439542162,
+      "totalCost": 198.32368736999967,
       "modelsUsed": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
-        "claude-fable-5-1"
+        "claude-fable-5-1",
+        "claude-haiku-5-5"
       ],
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "inputTokens": 2150,
-          "outputTokens": 844036,
-          "cacheCreationTokens": 4193259,
-          "cacheReadTokens": 185222543,
-          "cost": 74.90012359999997
+          "inputTokens": 4574,
+          "outputTokens": 2047188,
+          "cacheCreationTokens": 10420586,
+          "cacheReadTokens": 376055154,
+          "cost": 168.27601679999972
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "inputTokens": 826,
-          "outputTokens": 299505,
-          "cacheCreationTokens": 2845135,
-          "cacheReadTokens": 33487866,
-          "cost": 13.45832610000001
+          "inputTokens": 1054,
+          "outputTokens": 367655,
+          "cacheCreationTokens": 4416630,
+          "cacheReadTokens": 41879953,
+          "cost": 18.90822830000002
         },
         {
           "modelName": "claude-fable-5-1",
-          "inputTokens": 972,
-          "outputTokens": 46867,
-          "cacheCreationTokens": 501607,
-          "cacheReadTokens": 2346157,
-          "cost": 9.209696749999999
+          "inputTokens": 1262,
+          "outputTokens": 57192,
+          "cacheCreationTokens": 596508,
+          "cacheReadTokens": 3052146,
+          "cost": 11.091606500000001
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "inputTokens": 24,
+          "outputTokens": 19273,
+          "cacheCreationTokens": 277976,
+          "cacheReadTokens": 344987,
+          "cost": 0.04783576999999999
         }
       ]
     }
   ],
   "totals": {
-    "inputTokens": 831662,
-    "outputTokens": 167155187,
-    "cacheCreationTokens": 1492474098,
-    "cacheReadTokens": 42889420103,
-    "totalCost": 26312.868770869998,
-    "totalTokens": 44549881050
+    "inputTokens": 834628,
+    "outputTokens": 168456087,
+    "cacheCreationTokens": 1500645797,
+    "cacheReadTokens": 43089695777,
+    "totalCost": 26413.624311789998,
+    "totalTokens": 44759632289
   }
 }
