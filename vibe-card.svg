@@ -23,56 +23,56 @@
     </g>
     <g transform="translate(150, 0)">
       <text class="stat-label">Total Cost</text>
-      <text y="22" class="stat-value">$30207.13</text>
+      <text y="22" class="stat-value">$30223.41</text>
     </g>
     <g transform="translate(320, 0)">
       <text class="stat-label">📅 Today</text>
-      <text y="22" class="stat-value-small">778.3M / $312.78</text>
+      <text y="22" class="stat-value-small">800.1M / $326.42</text>
     </g>
     <g transform="translate(510, 0)">
       <text class="stat-label">📊 This Week</text>
-      <text y="22" class="stat-value-small">4.8B / $2166.83</text>
+      <text y="22" class="stat-value-small">4.9B / $2183.11</text>
     </g>
     <g transform="translate(710, 0)">
       <text class="stat-label">📈 This Month</text>
-      <text y="22" class="stat-value-small">25B / $11873.03</text>
+      <text y="22" class="stat-value-small">25B / $11889.30</text>
     </g>
   </g>
   <!-- Weekly Usage Chart -->
   <g transform="translate(25, 105)">
     <rect x="0" y="0" width="850" height="100" rx="4" fill="#161b22"/>
-    <text x="45" y="15" text-anchor="end" class="model-label">1.5B</text>
-    <text x="45" y="52.5" text-anchor="end" class="model-label">760.9M</text>
+    <text x="45" y="15" text-anchor="end" class="model-label">1.2B</text>
+    <text x="45" y="52.5" text-anchor="end" class="model-label">590.1M</text>
     <text x="45" y="90" text-anchor="end" class="model-label">0</text>
     <line x1="50" y1="5" x2="50" y2="80" stroke="#30363d" stroke-width="1"/>
-    <rect x="60" y="5" width="49" height="75" rx="3" fill="#58a6ff"/>
-    <text x="84.5" y="95" text-anchor="middle" class="model-label">11/27</text>
-    <rect x="115" y="43.923756577134185" width="49" height="36.076243422865815" rx="3" fill="#58a6ff"/>
-    <text x="139.5" y="95" text-anchor="middle" class="model-label">11/28</text>
-    <rect x="170" y="49.812156892775675" width="49" height="30.187843107224328" rx="3" fill="#58a6ff"/>
-    <text x="194.5" y="95" text-anchor="middle" class="model-label">11/29</text>
-    <rect x="225" y="28.797687925343723" width="49" height="51.20231207465628" rx="3" fill="#58a6ff"/>
-    <text x="249.5" y="95" text-anchor="middle" class="model-label">11/30</text>
-    <rect x="280" y="21.83596502331372" width="49" height="58.16403497668628" rx="3" fill="#58a6ff"/>
-    <text x="304.5" y="95" text-anchor="middle" class="model-label">12/01</text>
-    <rect x="335" y="56.026122716218424" width="49" height="23.973877283781576" rx="3" fill="#58a6ff"/>
-    <text x="359.5" y="95" text-anchor="middle" class="model-label">12/02</text>
-    <rect x="390" y="57.99349059584874" width="49" height="22.006509404151263" rx="3" fill="#58a6ff"/>
-    <text x="414.5" y="95" text-anchor="middle" class="model-label">12/03</text>
-    <rect x="445" y="65.89249657976794" width="49" height="14.107503420232067" rx="3" fill="#58a6ff"/>
-    <text x="469.5" y="95" text-anchor="middle" class="model-label">12/04</text>
-    <rect x="500" y="57.237018153601554" width="49" height="22.762981846398443" rx="3" fill="#58a6ff"/>
-    <text x="524.5" y="95" text-anchor="middle" class="model-label">12/05</text>
-    <rect x="555" y="56.101231559275796" width="49" height="23.898768440724204" rx="3" fill="#58a6ff"/>
-    <text x="579.5" y="95" text-anchor="middle" class="model-label">12/06</text>
-    <rect x="610" y="56.03319285704775" width="49" height="23.96680714295225" rx="3" fill="#58a6ff"/>
-    <text x="634.5" y="95" text-anchor="middle" class="model-label">12/07</text>
-    <rect x="665" y="37.29490372190692" width="49" height="42.70509627809308" rx="3" fill="#58a6ff"/>
-    <text x="689.5" y="95" text-anchor="middle" class="model-label">12/08</text>
-    <rect x="720" y="29.626187042252717" width="49" height="50.37381295774728" rx="3" fill="#58a6ff"/>
-    <text x="744.5" y="95" text-anchor="middle" class="model-label">12/09</text>
-    <rect x="775" y="41.64256369932639" width="49" height="38.35743630067361" rx="3" fill="#58a6ff"/>
-    <text x="799.5" y="95" text-anchor="middle" class="model-label">12/10</text>
+    <rect x="60" y="33.481249060532654" width="49" height="46.518750939467346" rx="3" fill="#58a6ff"/>
+    <text x="84.5" y="95" text-anchor="middle" class="model-label">11/28</text>
+    <rect x="115" y="41.0740858341528" width="49" height="38.9259141658472" rx="3" fill="#58a6ff"/>
+    <text x="139.5" y="95" text-anchor="middle" class="model-label">11/29</text>
+    <rect x="170" y="13.976839689019755" width="49" height="66.02316031098024" rx="3" fill="#58a6ff"/>
+    <text x="194.5" y="95" text-anchor="middle" class="model-label">11/30</text>
+    <rect x="225" y="5" width="49" height="75" rx="3" fill="#58a6ff"/>
+    <text x="249.5" y="95" text-anchor="middle" class="model-label">12/01</text>
+    <rect x="280" y="49.08672520734984" width="49" height="30.91327479265016" rx="3" fill="#58a6ff"/>
+    <text x="304.5" y="95" text-anchor="middle" class="model-label">12/02</text>
+    <rect x="335" y="51.62356074552075" width="49" height="28.37643925447925" rx="3" fill="#58a6ff"/>
+    <text x="359.5" y="95" text-anchor="middle" class="model-label">12/03</text>
+    <rect x="390" y="61.80898631015704" width="49" height="18.19101368984296" rx="3" fill="#58a6ff"/>
+    <text x="414.5" y="95" text-anchor="middle" class="model-label">12/04</text>
+    <rect x="445" y="50.648122346323035" width="49" height="29.351877653676965" rx="3" fill="#58a6ff"/>
+    <text x="469.5" y="95" text-anchor="middle" class="model-label">12/05</text>
+    <rect x="500" y="49.18357480231967" width="49" height="30.816425197680335" rx="3" fill="#58a6ff"/>
+    <text x="524.5" y="95" text-anchor="middle" class="model-label">12/06</text>
+    <rect x="555" y="49.09584184725304" width="49" height="30.90415815274696" rx="3" fill="#58a6ff"/>
+    <text x="579.5" y="95" text-anchor="middle" class="model-label">12/07</text>
+    <rect x="610" y="24.933630857268014" width="49" height="55.066369142731986" rx="3" fill="#58a6ff"/>
+    <text x="634.5" y="95" text-anchor="middle" class="model-label">12/08</text>
+    <rect x="665" y="15.045153360742844" width="49" height="64.95484663925716" rx="3" fill="#58a6ff"/>
+    <text x="689.5" y="95" text-anchor="middle" class="model-label">12/09</text>
+    <rect x="720" y="29.15494811876173" width="49" height="50.84505188123827" rx="3" fill="#58a6ff"/>
+    <text x="744.5" y="95" text-anchor="middle" class="model-label">12/10</text>
+    <rect x="775" y="78" width="49" height="2" rx="3" fill="#58a6ff"/>
+    <text x="799.5" y="95" text-anchor="middle" class="model-label">12/11</text>
   </g>
   <!-- Model Breakdown -->
   <g transform="translate(25, 245)">
@@ -80,7 +80,7 @@
     <g transform="translate(0, 18)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
       <rect x="0" y="2" width="247.9" height="10" rx="3" fill="#58a6ff"/>
-      <text x="680" y="11" class="model-label">5-5 37% ($11153.84)</text>
+      <text x="680" y="11" class="model-label">5-5 37% ($11166.27)</text>
     </g>
     <g transform="translate(0, 38)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
@@ -90,7 +90,7 @@
     <g transform="translate(0, 58)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
       <rect x="0" y="2" width="80.39999999999999" height="10" rx="3" fill="#58a6ff"/>
-      <text x="680" y="11" class="model-label">5-1 12% ($3665.06)</text>
+      <text x="680" y="11" class="model-label">5-1 12% ($3668.91)</text>
     </g>
     <g transform="translate(0, 78)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
@@ -103,5 +103,5 @@
       <text x="680" y="11" class="model-label">5-2 6% ($1882.13)</text>
     </g>
   </g>
-  <text x="25" y="390" class="footer">Updated: 2026-12-10 13:53 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
+  <text x="25" y="390" class="footer">Updated: 2026-12-10 15:06 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
 </svg>
