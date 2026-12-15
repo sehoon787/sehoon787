@@ -1,6 +1,8 @@
+<!--
 [![Naver](https://img.shields.io/badge/Naver-03C75A?style=flat&logo=naver&logoColor=white)](mailto:sehoon787@naver.com)
 [![Korea Univ](https://img.shields.io/badge/Korea%20Univ-8B0000?style=flat&logo=gmail&logoColor=white)](mailto:sehoon787@korea.ac.kr)
 [![Tech Blog](https://img.shields.io/badge/Tech%20Blog-555263?style=flat&logo=tistory&logoColor=white)](https://aliencoder.tistory.com/)
+-->
 
 ---
 
