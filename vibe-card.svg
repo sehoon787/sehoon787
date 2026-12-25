@@ -19,23 +19,23 @@
   <g transform="translate(25, 60)">
     <g>
       <text class="stat-label">Total Tokens</text>
-      <text y="22" class="stat-value">55.2B</text>
+      <text y="22" class="stat-value">55.4B</text>
     </g>
     <g transform="translate(150, 0)">
       <text class="stat-label">Total Cost</text>
-      <text y="22" class="stat-value">$30920.85</text>
+      <text y="22" class="stat-value">$31013.58</text>
     </g>
     <g transform="translate(320, 0)">
       <text class="stat-label">📅 Today</text>
-      <text y="22" class="stat-value-small">115M / $59.26</text>
+      <text y="22" class="stat-value-small">298.3M / $151.99</text>
     </g>
     <g transform="translate(510, 0)">
       <text class="stat-label">📊 This Week</text>
-      <text y="22" class="stat-value-small">4.2B / $1965.76</text>
+      <text y="22" class="stat-value-small">4.4B / $2058.49</text>
     </g>
     <g transform="translate(710, 0)">
       <text class="stat-label">📈 This Month</text>
-      <text y="22" class="stat-value-small">23.6B / $10318.97</text>
+      <text y="22" class="stat-value-small">23.8B / $10411.70</text>
     </g>
   </g>
   <!-- Weekly Usage Chart -->
@@ -71,7 +71,7 @@
     <text x="689.5" y="95" text-anchor="middle" class="model-label">12/23</text>
     <rect x="720" y="47.13650234680935" width="49" height="32.86349765319065" rx="3" fill="#58a6ff"/>
     <text x="744.5" y="95" text-anchor="middle" class="model-label">12/24</text>
-    <rect x="775" y="69.12022235854482" width="49" height="10.87977764145518" rx="3" fill="#58a6ff"/>
+    <rect x="775" y="51.77679993161249" width="49" height="28.22320006838751" rx="3" fill="#58a6ff"/>
     <text x="799.5" y="95" text-anchor="middle" class="model-label">12/25</text>
   </g>
   <!-- Model Breakdown -->
@@ -80,7 +80,7 @@
     <g transform="translate(0, 18)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
       <rect x="0" y="2" width="261.3" height="10" rx="3" fill="#58a6ff"/>
-      <text x="680" y="11" class="model-label">5-5 39% ($12141.62)</text>
+      <text x="680" y="11" class="model-label">5-5 39% ($12151.21)</text>
     </g>
     <g transform="translate(0, 38)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
@@ -100,8 +100,8 @@
     <g transform="translate(0, 98)">
       <rect x="0" y="2" width="670" height="10" rx="3" fill="#21262d"/>
       <rect x="0" y="2" width="40.199999999999996" height="10" rx="3" fill="#58a6ff"/>
-      <text x="680" y="11" class="model-label">5-2 6% ($1863.28)</text>
+      <text x="680" y="11" class="model-label">5-2 6% ($1884.89)</text>
     </g>
   </g>
-  <text x="25" y="390" class="footer">Updated: 2026-12-25 13:23 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
+  <text x="25" y="390" class="footer">Updated: 2026-12-25 15:04 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
 </svg>
