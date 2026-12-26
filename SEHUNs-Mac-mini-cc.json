@@ -5686,12 +5686,12 @@
     },
     {
       "date": "2026-12-26",
-      "inputTokens": 2881,
-      "outputTokens": 2287126,
-      "cacheCreationTokens": 16081524,
-      "cacheReadTokens": 310578333,
-      "totalTokens": 328949864,
-      "totalCost": 168.00487168,
+      "inputTokens": 3247,
+      "outputTokens": 2552056,
+      "cacheCreationTokens": 19209074,
+      "cacheReadTokens": 340027677,
+      "totalTokens": 361792054,
+      "totalCost": 194.83255448000006,
       "modelsUsed": [
         "claude-opus-5-6",
         "claude-opus-5-5",
@@ -5702,11 +5702,11 @@
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "inputTokens": 2173,
-          "outputTokens": 1708719,
-          "cacheCreationTokens": 12699080,
-          "cacheReadTokens": 243912288,
-          "cost": 146.46092960000007
+          "inputTokens": 2533,
+          "outputTokens": 1971576,
+          "cacheCreationTokens": 15669064,
+          "cacheReadTokens": 273048633,
+          "cost": 172.3966986000002
         },
         {
           "modelName": "claude-sonnet-5-6",
@@ -5726,11 +5726,11 @@
         },
         {
           "modelName": "claude-opus-5-5",
-          "inputTokens": 12,
-          "outputTokens": 3829,
-          "cacheCreationTokens": 225894,
-          "cacheReadTokens": 623254,
-          "cost": 1.3307488
+          "inputTokens": 18,
+          "outputTokens": 5902,
+          "cacheCreationTokens": 383460,
+          "cacheReadTokens": 936253,
+          "cost": 2.2226626
         },
         {
           "modelName": "claude-haiku-5-5",
@@ -5744,11 +5744,11 @@
     }
   ],
   "totals": {
-    "inputTokens": 1396101,
-    "outputTokens": 208642818,
-    "cacheCreationTokens": 1718326377,
-    "cacheReadTokens": 47459117071,
-    "totalCost": 28354.094433479993,
-    "totalTokens": 49387482367
+    "inputTokens": 1396467,
+    "outputTokens": 208907748,
+    "cacheCreationTokens": 1721453927,
+    "cacheReadTokens": 47488566415,
+    "totalCost": 28380.92211627999,
+    "totalTokens": 49420324557
   }
 }
