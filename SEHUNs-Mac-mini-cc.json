@@ -5790,14 +5790,36 @@
           "cost": 2.075888
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "inputTokens": 356,
+      "outputTokens": 166611,
+      "cacheCreationTokens": 2236296,
+      "cacheReadTokens": 31031439,
+      "totalTokens": 33434702,
+      "totalCost": 20.721411800000006,
+      "modelsUsed": [
+        "claude-opus-5-6"
+      ],
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "inputTokens": 356,
+          "outputTokens": 166611,
+          "cacheCreationTokens": 2236296,
+          "cacheReadTokens": 31031439,
+          "cost": 20.721411800000006
+        }
+      ]
     }
   ],
   "totals": {
-    "inputTokens": 1403341,
-    "outputTokens": 212320695,
-    "cacheCreationTokens": 1747521737,
-    "cacheReadTokens": 48186279264,
-    "totalCost": 28657.309626379993,
-    "totalTokens": 50147525037
+    "inputTokens": 1403697,
+    "outputTokens": 212487306,
+    "cacheCreationTokens": 1749758033,
+    "cacheReadTokens": 48217310703,
+    "totalCost": 28678.031038179994,
+    "totalTokens": 50180959739
   }
 }
