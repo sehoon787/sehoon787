@@ -19,23 +19,23 @@
   <g transform="translate(25, 60)">
     <g>
       <text class="stat-label">Total Tokens</text>
-      <text y="22" class="stat-value">56.2B</text>
+      <text y="22" class="stat-value">56.3B</text>
     </g>
     <g transform="translate(150, 0)">
       <text class="stat-label">Total Cost</text>
-      <text y="22" class="stat-value">$31359.39</text>
+      <text y="22" class="stat-value">$31388.50</text>
     </g>
     <g transform="translate(320, 0)">
       <text class="stat-label">📅 Today</text>
-      <text y="22" class="stat-value-small">534.3M / $268.53</text>
+      <text y="22" class="stat-value-small">378.4M / $108.14</text>
     </g>
     <g transform="translate(510, 0)">
       <text class="stat-label">📊 This Week</text>
-      <text y="22" class="stat-value-small">4.7B / $2139.18</text>
+      <text y="22" class="stat-value-small">4.2B / $1830.21</text>
     </g>
     <g transform="translate(710, 0)">
       <text class="stat-label">📈 This Month</text>
-      <text y="22" class="stat-value-small">23.1B / $10170.53</text>
+      <text y="22" class="stat-value-small">20.1B / $9117.57</text>
     </g>
   </g>
   <!-- Weekly Usage Chart -->
@@ -71,7 +71,7 @@
     <text x="689.5" y="95" text-anchor="middle" class="model-label">12/25</text>
     <rect x="720" y="29.457630056506353" width="49" height="50.54236994349365" rx="3" fill="#58a6ff"/>
     <text x="744.5" y="95" text-anchor="middle" class="model-label">12/26</text>
-    <rect x="775" y="53.123094599804986" width="49" height="26.87690540019501" rx="3" fill="#58a6ff"/>
+    <rect x="775" y="44.203243816411934" width="49" height="35.796756183588066" rx="3" fill="#58a6ff"/>
     <text x="799.5" y="95" text-anchor="middle" class="model-label">12/27</text>
   </g>
   <!-- Model Breakdown -->
@@ -103,5 +103,5 @@
       <text x="680" y="11" class="model-label">5-2 6% ($1889.13)</text>
     </g>
   </g>
-  <text x="25" y="390" class="footer">Updated: 2026-12-26 21:33 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
+  <text x="25" y="390" class="footer">Updated: 2026-12-27 03:04 UTC • Powered by <a href="https://aliencoder.tistory.com/" target="_blank">VibeDashboard</a></text>
 </svg>
